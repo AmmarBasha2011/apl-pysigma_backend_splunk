@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pysigma_backend_splunk للغة APL
 
 مكتبة sigma للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sigma`.
